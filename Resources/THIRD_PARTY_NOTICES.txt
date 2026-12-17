@@ -1,0 +1,32 @@
+THIRD-PARTY NOTICES
+
+BookRestore integration
+
+The downloads.28/BLDatabaseManager chain and its database templates are based on SparseBox and the public BookRestore research linked below. Swiss Knife implements its own restricted package builder, loopback HTTP transport, session cleanup and user interface. The integration permits only explicitly selected mobile-owned TelephonyUI cache files for the passcode and dialer features.
+
+SparseBox
+Source: https://github.com/khanhduytran0/SparseBox
+Integrated source revision: bb431f371bee9de8005504e3a7e477253143d26d
+License: GNU Affero General Public License, version 3.
+The complete license is distributed at Swiss Knife/Exploits/BookRestore/AGPL-3.0.txt.
+
+BookRestore / download28 sandbox escape research
+Write-up: https://hanakim3945.github.io/posts/download28_sbx_escape/
+
+Landa KFD PUAF method
+
+Source: Dopamine / libkfd
+Repository: https://github.com/opa334/dopamine
+Integrated source revision: 5b1d2c1c3bf54dd8e3641d29c60cd3a0c13cde88
+Copyright (c) 2023 Félix Poulin-Bélanger. All rights reserved.
+The upstream copyright header is preserved in Swiss Knife/Exploits/KFD/libkfd/puaf/landa.h.
+No license terms beyond those present in the retrieved upstream source are asserted here.
+
+Research used for transport API verification
+
+idevice
+Source: https://github.com/jkcoxson/idevice
+Reviewed source revision: 49e95846aede47a819177fcd51fcfbf92f1087a1
+No idevice source file is copied into the BookRestore integration; the application calls the existing AirliftFFI binary interface.
+
+This notice records provenance and is not a claim that exploit execution has been tested on a physical device.
